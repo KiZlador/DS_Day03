@@ -1,0 +1,15 @@
+Thu Mar 13 02:36:34 2025    profile_stats
+
+         802942 function calls (778699 primitive calls) in 2.364 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1945 to 5 due to restriction <5>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+    168/1    0.001    0.000    2.364    2.364 {built-in method builtins.exec}
+        1    0.000    0.000    2.364    2.364 financial.py:1(<module>)
+        1    0.000    0.000    1.438    1.438 financial.py:15(get_data)
+        1    0.000    0.000    1.288    1.288 /mnt/c/Users/Kirill/Desktop/all/ws/school21/DS_BOOTCAMP/DS_Bootcamp.Day03-1/src/ex04/englishg_env/lib/python3.12/site-packages/requests/api.py:62(get)
+        1    0.000    0.000    1.288    1.288 /mnt/c/Users/Kirill/Desktop/all/ws/school21/DS_BOOTCAMP/DS_Bootcamp.Day03-1/src/ex04/englishg_env/lib/python3.12/site-packages/requests/api.py:14(request)
+
+
